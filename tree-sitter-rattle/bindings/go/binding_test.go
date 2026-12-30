@@ -3,7 +3,7 @@ package tree_sitter_rattle_test
 import (
 	"testing"
 
-	tree_sitter_rattle "github.com/christopherkarani/rattle-editors/tree-sitter-rattle/bindings/go"
+	tree_sitter_rattle "github.com/Halleck45/rattle-editors/tree-sitter-rattle/bindings/go"
 	tree_sitter "github.com/tree-sitter/go-tree-sitter"
 )
 

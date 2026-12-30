@@ -1,4 +1,4 @@
-module github.com/christopherkarani/rattle-editors/tree-sitter-rattle
+module github.com/Halleck45/rattle-editors/tree-sitter-rattle
 
 go 1.22
 
